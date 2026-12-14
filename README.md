@@ -1,5 +1,5 @@
 # caterinaspinello.it
 
-Sito statico di Caterina Spinello, servito da GitHub Pages.
-Migrato il 14/12/2026 dall'Hosting per WordPress Aruba. Copia del vecchio sito in archivio-wordpress/.
-Il dominio resta su Aruba (solo registrazione), i DNS puntano a GitHub Pages.
+Sito di Caterina Spinello, servito da GitHub Pages. Ora e attiva la pagina Sito in costruzione.
+Le pagine vecchie (Omaggio Tana del Luppolo 2023, immagini, copia del sito WordPress Aruba) sono nascoste: stanno solo nel ramo archivio, non vengono pubblicate.
+Il dominio resta su Aruba, i DNS puntano a GitHub Pages.
